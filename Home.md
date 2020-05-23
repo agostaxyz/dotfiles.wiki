@@ -4,7 +4,9 @@
 then  
 ```sh deployment.sh```  
   
-## CDesktop
+## CDesktop  
+A BSPWM and Polybar based desktop.  
+  
 |Category       |Software           |
 | ------------- |:-----------------:|
 |OS             |Void and Arch based|
